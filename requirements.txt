@@ -1,0 +1,9 @@
+# CPU-only PyTorch (the default PyPI build pulls multi-GB GPU libraries that do not fit on Streamlit Community Cloud)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+ultralytics==8.4.236
+opencv-python-headless
+numpy
+# After your local test works, replace the next line with:  streamlit==<output of: pip show streamlit>
+streamlit

@@ -1,0 +1,46 @@
+{
+  "ppe_weights": "ppe_best.pt",
+  "person_weights": "person_detector.pt",
+  "imgsz": 640,
+  "conf": 0.203,
+  "iou": 0.6,
+  "person_conf": 0.35,
+  "person_imgsz": 640,
+  "class_names": {
+    "0": "helmet",
+    "1": "vest"
+  },
+  "preprocessing": "Ultralytics letterbox to imgsz (aspect preserved, grey padding), BGR->RGB, /255, no other normalisation",
+  "association": {
+    "required": [
+      "helmet",
+      "vest"
+    ],
+    "head_classes": [
+      "helmet"
+    ],
+    "min_overlap_frac": 0.5,
+    "min_person_height_px": 60,
+    "border_margin_px": 3,
+    "regions": {
+      "helmet": {
+        "y_min": -0.15,
+        "y_max": 0.35
+      },
+      "vest": {
+        "y_min": 0.1,
+        "y_max": 0.8
+      }
+    }
+  },
+  "association_status": "HEURISTIC - not evaluated on ground truth until the manual protocol in cell 17 is completed",
+  "selected_experiment": "baseline_yolov8s_640",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "ultralytics": "8.4.236",
+    "opencv": "4.14.0",
+    "numpy": "2.1.3"
+  }
+}
